@@ -18,6 +18,7 @@ in progress.
 | --- | --- | --- | --- |
 | W1seGuy | Cryptography | Easy | [Cryptography/W1seGuy](Cryptography/W1seGuy) — repeating-key XOR, known-plaintext attack, and why key reuse leaks the whole message |
 | Blue | Exploitation | Easy | [Exploitation/Blue](Exploitation/Blue) — MS17-010 (EternalBlue), unpatched SMBv1, and why patching and disabling legacy protocols matters |
+| Confidential | Digital Forensics / Document Analysis | Easy | [Confidential](Linux/Confidential) — PDF structure, embedded images, and why covering up sensitive data is not redaction |
 
 More rooms will be added here as I complete them, in the same format:
 what I learned, design flaws, mitigation — nothing more.
