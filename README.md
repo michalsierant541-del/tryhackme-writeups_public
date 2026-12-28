@@ -21,6 +21,7 @@ Pre Security Certificate (July 2026), Jr Penetration Tester path in progress
 | Blue | Exploitation | Easy | [Exploitation/Blue](Exploitation/Blue) — MS17-010 (EternalBlue), unpatched SMBv1, and why patching and disabling legacy protocols matters |
 | Confidential | Digital Forensics / Document Analysis | Easy | [Confidential](Linux/Confidential) — PDF structure, embedded images, and why covering up sensitive data is not redaction |
 | Pickle Rick | Exploitation | Easy | [Exploitation/Pickle-Rick](Exploitation/Pickle-Rick) — web enumeration, secrets in public files, command panels, and least privilege |
+| Bounty Hacker | Exploitation | Easy | [Exploitation/Bounty-Hacker](Exploitation/Bounty-Hacker) — anonymous file access, weak passwords, and sudo least privilege |
 
 More rooms will be added here as I complete them, in the same format:
 what I learned, design flaws, mitigation — nothing more.
