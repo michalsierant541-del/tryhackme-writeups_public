@@ -22,6 +22,7 @@ Pre Security Certificate (July 2026), Jr Penetration Tester path in progress
 | Confidential | Digital Forensics / Document Analysis | Easy | [Confidential](Linux/Confidential) — PDF structure, embedded images, and why covering up sensitive data is not redaction |
 | Pickle Rick | Exploitation | Easy | [Exploitation/Pickle-Rick](Exploitation/Pickle-Rick) — web enumeration, secrets in public files, command panels, and least privilege |
 | Bounty Hacker | Exploitation | Easy | [Exploitation/Bounty-Hacker](Exploitation/Bounty-Hacker) — anonymous file access, weak passwords, and sudo least privilege |
+| Brooklyn Nine Nine | Exploitation | Easy | [Exploitation/Brooklyn-Nine-Nine](Exploitation/Brooklyn-Nine-Nine) — weak passwords, dictionary attacks on SSH, home-directory permissions, and sudo least privilege |
 
 More rooms will be added here as I complete them, in the same format:
 what I learned, design flaws, mitigation — nothing more.
